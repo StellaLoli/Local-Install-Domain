@@ -1,5 +1,12 @@
+# NAME:Local-Install-Domain
+# AUTHOR:StellaLoli
+# TOTAL:7
+
+#LCSign
 DOMAIN,i.lcsignx.com
+#SideKite
 DOMAIN,Icsk.zhosix.com
+#MangoSign
 DOMAIN,install.mangoapple.cn
 DOMAIN,install.mangoios.com
 DOMAIN,127-0-0-1.sslip.io
