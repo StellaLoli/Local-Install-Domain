@@ -32,6 +32,12 @@
 
 [Local-Install-Domain.list](https://raw.githubusercontent.com/StellaLoli/Local-Install-Domain/main/Local-Install-Domain.list)
 
+複製規則檔案網址：
+
+```text
+https://raw.githubusercontent.com/StellaLoli/Local-Install-Domain/main/Local-Install-Domain.list
+```
+
 ### 2. 匯入 Loon
 
 開啟 Loon，將本專案的規則檔案加入規則配置，並確保相關網域的策略為 `DIRECT`。
